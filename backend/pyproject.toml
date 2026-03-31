@@ -1,0 +1,20 @@
+[project]
+name = "quantum-shield"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "cryptography>=44.0.3",
+    "cyclonedx-python-lib>=11.7.0",
+    "dnspython>=2.8.0",
+    "fastapi>=0.135.2",
+    "h2>=4.3.0",
+    "httpx>=0.28.1",
+    "msgspec>=0.20.0",
+    "pydantic>=2.12.5",
+    "python-nmap>=0.7.1",
+    "rich>=14.3.3",
+    "sslyze>=6.3.0",
+    "uvicorn>=0.42.0",
+]
